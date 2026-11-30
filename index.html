@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0e">
+  <meta name="description" content="Conheça o KoalaClock para Android. Alarmes por grupo, múltiplos temporizadores e cronômetro com voltas. Baixe a última versão oficial.">
+  <title>KoalaClock — Download para Android</title>
+  <link rel="icon" href="koalaclock.png" type="image/png">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="downloads.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="brand" href="./" aria-label="KoalaClock — início">
+        <img src="koalaclock.png" width="44" height="44" alt="">
+        <span>KoalaClock</span>
+      </a>
+      <div class="header-actions">
+        <a class="repository" href="https://github.com/storinoz/KoalaClock-Releases" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema claro">
+          <span class="sun" aria-hidden="true">☀</span>
+          <span class="moon" aria-hidden="true">☾</span>
+          <span id="theme-label">Claro</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-copy">
+          <h1 id="headline">Um relógio para<br>sua <em>rotina.</em></h1>
+          <p class="description">Alarmes, temporizadores e cronômetro no seu Android. Com temas claro e escuro e suas configurações salvas no aparelho.</p>
+
+          <div class="download-area">
+            <div class="download-heading">
+              <h2>KoalaClock para Android</h2>
+              <span class="version" id="active-version" aria-live="polite">Último release</span>
+            </div>
+            <a class="download" id="android-download" href="https://github.com/storinoz/KoalaClock-Releases/releases/latest">
+              <span>
+                <strong id="download-label">Abrir último release</strong>
+                <small id="android-info">Android 8 ou superior · APK</small>
+              </span>
+              <span class="download-arrow" aria-hidden="true">↓</span>
+            </a>
+            <p class="download-note" id="download-status" role="status">Download oficial pelo GitHub.</p>
+            <button class="retry" id="retry" type="button" hidden>Tentar novamente</button>
+            <noscript><p class="download-note">O número da versão está disponível no último release.</p></noscript>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img class="mascot" src="koalaclock.png" width="1280" height="1280" alt="Logo do KoalaClock, com um coala cinza apoiado em um relógio azul de ponteiro vermelho" fetchpriority="high">
+        </div>
+      </section>
+
+      <section class="features" aria-label="Funcionalidades do KoalaClock">
+        <article>
+          <h2>Alarmes</h2>
+          <p>Organize por grupos, escolha os dias da semana e dispense apenas o próximo toque quando precisar.</p>
+        </article>
+        <article>
+          <h2>Temporizadores</h2>
+          <p>Mantenha várias contagens com nomes, atalhos rápidos e alertas ao terminar.</p>
+        </article>
+        <article>
+          <h2>Cronômetro</h2>
+          <p>Registre voltas e acompanhe os tempos individual e acumulado, com pausa e retomada.</p>
+        </article>
+      </section>
+
+      <section class="installation" aria-labelledby="installation-title">
+        <h2 id="installation-title">Para instalar ou atualizar</h2>
+        <p>Abra o APK no Android e confirme a instalação. Instale a atualização sobre o aplicativo existente para manter seus alarmes e preferências. Depois, busque novas versões em Configurações → Atualizações.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>KoalaClock <span aria-hidden="true">·</span> By KoalaBoy</p>
+      <a id="release-notes" href="https://github.com/storinoz/KoalaClock-Releases/releases/latest">Notas da versão <span aria-hidden="true">↗</span></a>
+    </footer>
+  </div>
+</body>
+</html>

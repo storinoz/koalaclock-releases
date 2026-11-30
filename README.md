@@ -2,7 +2,9 @@
 
 Aplicativo de relógio para Android com alarmes, temporizadores e cronômetro.
 
-Este repositório distribui os APKs oficiais assinados, as notas de versão e os arquivos de verificação. O desenvolvimento do aplicativo ocorre em um repositório privado.
+Este repositório contém a página de downloads, o logo e os APKs oficiais assinados, com notas de versão e arquivos de verificação. O desenvolvimento do aplicativo ocorre em um repositório privado.
+
+[Abrir a página de downloads](https://storinoz.github.io/KoalaClock-Releases/)
 
 [Baixar a versão mais recente](https://github.com/storinoz/KoalaClock-Releases/releases/latest)
 
