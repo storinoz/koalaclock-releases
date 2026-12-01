@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  const repository = 'https://github.com/storinoz/KoalaClock-Releases';
-  const apiUrl = 'https://api.github.com/repos/storinoz/KoalaClock-Releases/releases/latest';
+  const repository = 'https://github.com/storinoz/koalaclock-releases';
+  const apiUrl = 'https://api.github.com/repos/storinoz/koalaclock-releases/releases/latest';
   const latestUrl = repository + '/releases/latest';
   const version = document.getElementById('active-version');
   const status = document.getElementById('download-status');
@@ -18,6 +18,12 @@
     label.textContent = 'Abrir último release';
     info.textContent = 'Android 8 ou superior · APK';
     notes.href = latestUrl;
+  }
+
+  function canonicalDownloadUrl(url) {
+    const prefix = repository + '/';
+    if (typeof url !== 'string' || url.slice(0, prefix.length).toLowerCase() !== prefix) return '';
+    return prefix + url.slice(prefix.length);
   }
 
   async function load() {
@@ -52,7 +58,7 @@
       if (assets.length !== 1) throw new Error('APK indisponível.');
       const apk = assets[0];
       const expectedUrl = repository + '/releases/download/' + release.tag_name + '/KoalaClock-' + name + '.apk';
-      if (apk.browser_download_url !== expectedUrl
+      if (canonicalDownloadUrl(apk.browser_download_url) !== expectedUrl
         || !Number.isSafeInteger(apk.size) || apk.size <= 0) throw new Error('APK inválido.');
 
       const size = (apk.size / (1024 * 1024)).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
